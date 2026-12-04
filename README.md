@@ -54,16 +54,6 @@ I'm passionate about software development, exploring emerging technologies, and 
 
 ---
 
-### 📌 Featured Projects
-
-I'm continuously working on projects to strengthen my development skills and explore new technologies.
-
-- **RAG Studio** – An AI-powered platform for creating and managing specialized chatbots using personal knowledge bases.
-- **Full-Stack Web Applications** – Building modern web applications with Next.js and backend technologies.
-- **Microservices Projects** – Exploring distributed systems and service-to-service communication.
-
----
-
 ### 🤝 Let's Connect!
 
 I'm always interested in learning, sharing knowledge, and connecting with other developers.
