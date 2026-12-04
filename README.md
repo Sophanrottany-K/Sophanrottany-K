@@ -1,4 +1,4 @@
-# Hi there, I'm Kim! 👋
+# Hi there, I'm Rottany! 👋
 
 ### 💻 Software Developer | Full-Stack Developer | AI Enthusiast
 
