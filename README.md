@@ -69,7 +69,7 @@ I'm continuously working on projects to strengthen my development skills and exp
 I'm always interested in learning, sharing knowledge, and connecting with other developers.
 
 - GitHub: [@Sophanrottany-K](https://github.com/Sophanrottany-K)
-- LinkedIn: [Korn Sophanrottany](www.linkedin.com/in/korn-sophanrottany-1bbaa3427)
+- LinkedIn: [Korn Sophanrottany](https://www.linkedin.com/in/korn-sophanrottany-1bbaa3427/)
 
 ---
 
