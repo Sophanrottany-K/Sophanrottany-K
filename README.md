@@ -64,20 +64,12 @@ I'm continuously working on projects to strengthen my development skills and exp
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Let's Connect!
 
 I'm always interested in learning, sharing knowledge, and connecting with other developers.
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- GitHub: [@Sophanrottany-K](https://github.com/Sophanrottany-K)
+- LinkedIn: [Korn Sophanrottany](www.linkedin.com/in/korn-sophanrottany-1bbaa3427)
 
 ---
 
